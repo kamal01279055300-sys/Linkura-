@@ -1,0 +1,233 @@
+/* ==========================================================================
+   3D OVERLAPPING FAN-DECK PACKAGE CARDS CSS (Inspired by Game Store UI Ref)
+   ========================================================================== */
+
+.fandeck-section-wrapper {
+  margin-top: 45px;
+  position: relative;
+  padding: 40px 0 20px 0;
+  overflow: visible;
+}
+
+.fandeck-header-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.fandeck-header-title h4 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+
+.fandeck-header-title p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* Fan Deck Stage */
+.fandeck-stage {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  padding: 50px 10px 30px 10px;
+  perspective: 1200px;
+  flex-wrap: wrap;
+}
+
+/* Individual Fan Deck Card */
+.fandeck-card {
+  position: relative;
+  width: 250px;
+  min-height: 420px;
+  border-radius: 28px;
+  padding: 30px 22px;
+  transition: all 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+  transform-style: preserve-3d;
+  user-select: none;
+}
+
+/* Card Color Variants with Luxury Glows */
+.fandeck-card.card-theme-1 {
+  background: linear-gradient(180deg, #ff4e50 0%, #1f1214 65%, #140d10 100%);
+  border: 2px solid rgba(255, 78, 80, 0.6);
+}
+
+.fandeck-card.card-theme-2 {
+  background: linear-gradient(180deg, #f98435 0%, #261612 65%, #16100e 100%);
+  border: 2px solid rgba(249, 132, 53, 0.6);
+}
+
+.fandeck-card.card-theme-3 {
+  background: linear-gradient(180deg, #ff6d29 0%, #2b1812 65%, #181110 100%);
+  border: 2px solid var(--primary);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.85), 0 0 35px rgba(255, 109, 41, 0.35);
+  transform: translateY(-15px) scale(1.04);
+  z-index: 10;
+}
+
+.fandeck-card.card-theme-4 {
+  background: linear-gradient(180deg, #20c997 0%, #0d211b 65%, #0a1714 100%);
+  border: 2px solid rgba(32, 201, 151, 0.6);
+}
+
+.fandeck-card.card-theme-5 {
+  background: linear-gradient(180deg, #9b51e0 0%, #1c1129 65%, #120b1c 100%);
+  border: 2px solid rgba(155, 81, 224, 0.6);
+}
+
+/* Hover Lift Effect */
+.fandeck-card:hover {
+  transform: translateY(-30px) scale(1.08) rotateZ(0deg) !important;
+  z-index: 25 !important;
+  box-shadow: 0 35px 80px rgba(0, 0, 0, 0.95), 0 0 50px rgba(255, 109, 41, 0.5);
+}
+
+/* Card Top Pill Badge */
+.fandeck-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.fandeck-icon-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.fandeck-icon-circle img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.fandeck-badge-pill {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 50px;
+}
+
+/* Card Body */
+.fandeck-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 6px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.fandeck-hires-target {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.fandeck-rate-box {
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 12px 14px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.fandeck-rate-label {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.fandeck-rate-num {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #FFFFFF;
+  font-family: var(--font-code);
+  line-height: 1.1;
+}
+
+.fandeck-features-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.fandeck-features-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #e0e0e0;
+}
+
+.fandeck-features-list li .check-icon {
+  color: #FFFFFF;
+  font-weight: 900;
+  font-size: 0.85rem;
+}
+
+.fandeck-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
+  padding: 10px 16px;
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: var(--transition-smooth);
+  width: 100%;
+}
+
+.fandeck-card:hover .fandeck-btn {
+  background: #FFFFFF;
+  color: #000000;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 1200px) {
+  .fandeck-stage {
+    gap: 18px;
+  }
+  .fandeck-card {
+    width: 220px;
+    transform: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .fandeck-stage {
+    flex-direction: column;
+    align-items: center;
+  }
+  .fandeck-card {
+    width: 100%;
+    max-width: 320px;
+    min-height: auto;
+  }
+}

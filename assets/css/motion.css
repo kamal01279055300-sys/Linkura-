@@ -1,0 +1,257 @@
+/* ==========================================================================
+   MOTION & CREATIVE CAPSULES CSS (Inspired by User's Portfolio & Purpose Refs)
+   ========================================================================== */
+
+/* 1. Dedicated Sticker Capsules Manifesto Showcase Section (Ref 1 & Ref 2) */
+.manifesto-section {
+  position: relative;
+  padding: 110px 0;
+  background: radial-gradient(circle at center, rgba(32, 22, 28, 0.75) 0%, rgba(10, 8, 10, 0.98) 100%);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  overflow: hidden;
+  text-align: center;
+}
+
+.manifesto-glow-aura {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 750px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(255, 109, 41, 0.22) 0%, rgba(69, 48, 39, 0.05) 50%, transparent 70%);
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+.manifesto-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary);
+  background: rgba(255, 109, 41, 0.12);
+  border: 1px solid rgba(255, 109, 41, 0.35);
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.manifesto-big-title {
+  font-size: 3.2rem;
+  font-weight: 900;
+  line-height: 1.3;
+  max-width: 1050px;
+  margin: 0 auto 45px auto;
+  letter-spacing: -0.02em;
+}
+
+.manifesto-capsules-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 10px 15px;
+}
+
+/* Individual Sticker Capsule */
+.sticker-capsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 26px;
+  border-radius: 100px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.75);
+  transform-origin: center;
+  user-select: none;
+}
+
+/* Color & Rotation Variations for Organic Sticker Vibe */
+.sticker-capsule.cap-neon-orange {
+  background: linear-gradient(135deg, #FF8952 0%, #FF6D29 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  transform: rotate(-3deg);
+  box-shadow: 0 12px 30px rgba(255, 109, 41, 0.45);
+}
+
+.sticker-capsule.cap-amber-dark {
+  background: rgba(45, 30, 24, 0.92);
+  backdrop-filter: blur(14px);
+  color: #FFB380;
+  border: 1px solid rgba(255, 109, 41, 0.45);
+  transform: rotate(2.5deg);
+}
+
+.sticker-capsule.cap-obsidian {
+  background: rgba(22, 18, 22, 0.95);
+  backdrop-filter: blur(14px);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transform: rotate(-2.5deg);
+}
+
+.sticker-capsule.cap-lemon-glow {
+  background: #cbfb45;
+  color: #0f1205;
+  border: 1px solid #e1ff78;
+  transform: rotate(4deg);
+  box-shadow: 0 12px 30px rgba(203, 251, 69, 0.35);
+}
+
+.sticker-capsule.cap-crimson {
+  background: linear-gradient(135deg, #ff4757 0%, #d63031 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transform: rotate(-4deg);
+  box-shadow: 0 12px 30px rgba(255, 71, 87, 0.35);
+}
+
+.sticker-capsule.cap-emerald {
+  background: #2ed573;
+  color: #051a0e;
+  border: 1px solid #7bed9f;
+  transform: rotate(3deg);
+  box-shadow: 0 12px 30px rgba(46, 213, 115, 0.35);
+}
+
+.sticker-capsule.cap-purple {
+  background: linear-gradient(135deg, #9b51e0 0%, #6c3483 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transform: rotate(-2deg);
+  box-shadow: 0 12px 30px rgba(155, 81, 224, 0.35);
+}
+
+/* Hover Lift Effect */
+.sticker-capsule:hover {
+  transform: translateY(-14px) scale(1.16) rotate(0deg) !important;
+  z-index: 30 !important;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.95), 0 0 50px var(--primary-glow-intense);
+}
+
+/* 2. Interactive Soundwave / Metric Bars Widget (Ref 3) */
+.soundwave-bars-widget {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  height: 42px;
+  padding: 4px;
+}
+
+.soundwave-bar {
+  width: 6px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, var(--primary) 0%, #d44707 100%);
+  animation: wavePulse 1.8s ease-in-out infinite alternate;
+}
+
+.soundwave-bar:nth-child(1) { height: 35%; animation-delay: 0.1s; }
+.soundwave-bar:nth-child(2) { height: 75%; animation-delay: 0.3s; }
+.soundwave-bar:nth-child(3) { height: 100%; animation-delay: 0.5s; }
+.soundwave-bar:nth-child(4) { height: 50%; animation-delay: 0.2s; }
+.soundwave-bar:nth-child(5) { height: 85%; animation-delay: 0.4s; }
+.soundwave-bar:nth-child(6) { height: 40%; animation-delay: 0.6s; }
+
+@keyframes wavePulse {
+  0% { transform: scaleY(0.4); opacity: 0.6; }
+  100% { transform: scaleY(1.1); opacity: 1; filter: drop-shadow(0 0 8px var(--primary)); }
+}
+
+/* 3. Team Avatar Stack with Glowing Colored Rings (Ref 3) */
+.team-avatars-glow-stack {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.avatar-ring-item {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  margin-right: -10px;
+  position: relative;
+  transition: transform 0.3s ease;
+  overflow: hidden;
+}
+
+body.lang-en .avatar-ring-item {
+  margin-right: 0;
+  margin-left: -10px;
+}
+
+.avatar-ring-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-ring-item.ring-orange {
+  border: 2px solid #FF6D29;
+  box-shadow: 0 0 12px rgba(255, 109, 41, 0.7);
+}
+
+.avatar-ring-item.ring-cyan {
+  border: 2px solid #00d2d3;
+  box-shadow: 0 0 12px rgba(0, 210, 211, 0.7);
+}
+
+.avatar-ring-item.ring-green {
+  border: 2px solid #1dd1a1;
+  box-shadow: 0 0 12px rgba(29, 209, 161, 0.7);
+}
+
+.avatar-ring-item.ring-purple {
+  border: 2px solid #9b51e0;
+  box-shadow: 0 0 12px rgba(155, 81, 224, 0.7);
+}
+
+.avatar-ring-item:hover {
+  transform: translateY(-5px) scale(1.15);
+  z-index: 10;
+}
+
+/* 4. Mouse Glow Aura Cursor Light */
+.cursor-glow-aura {
+  position: fixed;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 109, 41, 0.09) 0%, rgba(255, 109, 41, 0.02) 45%, transparent 70%);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.3s ease;
+  mix-blend-mode: screen;
+}
+
+/* 5. Scroll Reveal Motion Animations */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .manifesto-big-title {
+    font-size: 2.1rem;
+  }
+  .sticker-capsule {
+    font-size: 0.9rem;
+    padding: 10px 18px;
+  }
+}

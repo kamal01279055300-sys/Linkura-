@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LINKURA OUTSOURCE | الشريك الاستراتيجي الأول لإدارة وتعهيد الموارد البشرية والتوظيف المتسارع</title>
+  <meta name="description" content="حلول متكاملة في تعهيد الموارد البشرية (HR Outsourcing) والتوظيف المتسارع للشركات الناشئة والمؤسسات الكبرى. فريق كامل بتكلفة موظف واحد وسرعة تعيين خلال أسبوعين." />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo/linkura_logo.png" />
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Ambient Glow Spheres & Background Grid -->
+  <div class="ambient-glow-sphere glow-top-left"></div>
+  <div class="ambient-glow-sphere glow-bottom-right"></div>
+  <div class="ambient-glow-sphere glow-center"></div>
+  <div class="noise-overlay"></div>
+
+  <!-- =========================================================================
+       1. FLOATING GLASS HEADER & NAVIGATION
+       ========================================================================= -->
+  <header class="header-glass">
+    <div class="nav-content">
+      <!-- Brand Logo -->
+      <a href="#hero" class="nav-brand">
+        <img src="assets/logo/linkura_logo.png" alt="LINKURA OUTSOURCE" class="nav-logo-img" />
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links">
+        <li class="nav-item"><a href="#about" data-nav="about">عن الشركة</a></li>
+        <li class="nav-item"><a href="#services" data-nav="services">الخدمات</a></li>
+        <li class="nav-item"><a href="#sectors" data-nav="sectors">القطاعات</a></li>
+        <li class="nav-item"><a href="#models" data-nav="models">نماذج التشغيل</a></li>
+        <li class="nav-item"><a href="#comparison" data-nav="comparison">المقارنة</a></li>
+        <li class="nav-item"><a href="#pricing" data-nav="pricing">الأسعار</a></li>
+        <li class="nav-item"><a href="#process" data-nav="process">رحلة العمل</a></li>
+        <li class="nav-item"><a href="#clients" data-nav="clients">العملاء</a></li>
+        <li class="nav-item"><a href="#faq" data-nav="faq">الأسئلة</a></li>
+      </ul>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Language Switcher -->
+        <button id="langToggleBtn" class="btn-lang" aria-label="Toggle Language">
+          <span>🌐</span> English
+        </button>
+
+        <!-- CTA Button -->
+        <a href="#contact" class="btn-primary open-modal-btn" data-nav="freeAuditBtn">
+          استشارة مجانية 🚀
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       2. HERO SECTION (Cinematic Video Background & 3D Visual)
+       ========================================================================= -->
+  <section id="hero" class="hero-section">
+    <!-- Video Background Loop -->
+    <video class="hero-video-bg" autoplay muted loop playsinline poster="assets/images/hero_leader.jpg">
+      <source src="assets/videos/dark_luxury_bg.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-gradient-mask"></div>
+
+    <div class="site-container">
+      <div class="hero-grid">
+        <!-- Left: Text Content -->
+        <div class="hero-text-content">
+          <div class="hero-pill-badge">
+            <span class="dot-pulse"></span>
+            <span id="heroBadgeText">الشريك الاستراتيجي الأول لإدارة وتعهيد الموارد البشرية والتوظيف المتسارع</span>
+          </div>
+
+          <h1 id="heroTitle" class="hero-title text-gradient">
+            لا تكتفِ بملء الشواغر.. نحن نبني المنظومة البشرية المتكاملة التي تقود نمو شركتك
+          </h1>
+
+          <p id="heroSubtitle" class="hero-description">
+            نحول إدارة الموارد البشرية من عبء إداري وتكلفة تشغيلية إلى محرك نمو استراتيجي. نقدم لشركتك فريقاً متكاملاً من كبار خبراء التوظيف، مسؤولي الرواتب، ومستشاري التطوير المؤسسي بتكلفة أقل من راتب موظف فردي، مع ضمان تعيين قياسي خلال أسبوعين وصفر مصاريف تأسيس.
+          </p>
+
+          <div class="hero-cta-group">
+            <button class="btn-primary open-modal-btn" id="heroCtaPrimary">
+              احجز جلسة تشخيص مجانية الآن 🚀
+            </button>
+            <a href="#pricing" class="btn-secondary" id="heroCtaSecondary">
+              استكشف مصفوفة الخدمات والباقات ↗
+            </a>
+          </div>
+
+          <!-- Live Stats Strip -->
+          <div class="stats-strip" id="heroStatsContainer">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- Right: 3D Visual Floating Logo Showcase -->
+        <div class="hero-visual-wrapper">
+          <div class="hero-3d-logo-stage">
+            <div class="logo-ambient-halo"></div>
+            <img src="assets/logo/hero_3d_logo_clean.png" alt="LINKURA 3D Floating Glass Logo" class="hero-3d-logo-img" id="hero3dLogo" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. CLIENT TRUST WALL (Infinite Logo Marquee - 23 Clients)
+       ========================================================================= -->
+  <section id="clients" class="marquee-container">
+    <div class="marquee-track" id="marqueeTrack">
+      <!-- Populated dynamically via JS -->
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3.5 DEDICATED MANIFESTO & CREATIVE STICKER CAPSULES SHOWCASE (Ref 1 & 2)
+       ========================================================================= -->
+  <section id="manifesto" class="manifesto-section">
+    <div class="manifesto-glow-aura"></div>
+    <div class="site-container">
+      <span class="manifesto-tag" id="manifestoTag">ركائز القوة والتميز المؤسسي</span>
+      <h2 class="manifesto-big-title text-gradient" id="manifestoTitle">
+        نحن لا نكتفي بملء الشواغر.. نحن نبني المنظومة التي تحول رأس المال البشري إلى محرك نمو استراتيجي
+      </h2>
+      <div class="manifesto-capsules-cloud" id="manifestoCapsulesContainer">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. ABOUT LINKURA, VISION, MISSION & 5 CORE VALUES
+       ========================================================================= -->
+  <section id="about" class="section-padding">
+    <div class="site-container">
+      <div class="about-grid">
+        <div class="about-text-content">
+          <span class="section-tag" id="aboutTag">من نحن | شركاء النمو الاستراتيجي</span>
+          <h2 class="section-title text-gradient" id="aboutTitle">أكثر من مجرد وكالة توظيف.. شريكك الاستراتيجي للنمو المستدام</h2>
+          <p class="section-subtitle" id="aboutSubtitle">تأسست شركة لينكورا عام 2022 في قلب العاصمة التجارية بالدقي لتحدث تحولاً جذرياً في مفهوم تعهيد الموارد البشرية.</p>
+          <p id="aboutDesc1">نحن نؤمن بأن العنصر البشري هو المحرك الأساسي لأي نجاح تجاري. لذلك، لا نتعامل مع خدماتنا كمهام روتينية معزولة، بل نعمل كشريك أعمال استراتيجي يندمج بعمق داخل هيكل شركتك، لفهم أهدافك المالية والتوسعية وبناء الكوادر والأنظمة التي تضمن تحقيقها.</p>
+          <p id="aboutDesc2">سواء كنت شركة ناشئة في مراحل التأسيس الأولى، أو شركة متوسطة تشهد نمواً متسارعاً، أو كياناً كبيراً يسعى لضبط الامتثال والرواتب، فإن لينكورا تصمم لك باقة مرنة متكاملة تبدأ بجلسة تشخيص وتحليل مجانية شاملة قبل توقيع أي عقد.</p>
+
+          <div class="about-vision-mission-grid">
+            <div class="vm-card">
+              <h4 id="visionTitle">🎯 رؤيتنا الاستراتيجية</h4>
+              <p id="visionDesc">أن نكون الشريك الاستراتيجي الأول والمفضل لإدارة وتعهيد الموارد البشرية للشركات الباحثة عن حلول موثوقة، قابلة للتوسع، ومتكاملة تدعم النمو المستدام في مصر والشرق الأوسط.</p>
+            </div>
+            <div class="vm-card">
+              <h4 id="missionTitle">🚀 رسالتنا المؤسسية</h4>
+              <p id="missionDesc">تمكين الشركات ورواد الأعمال من التفرغ الكامل لتطوير منتجاتهم وزيادة مبيعاتهم، بينما تتولى لينكورا إدارة رأس المال البشري بأعلى معايير السرعة، الدقة، والحوكمة المؤسسية.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-media-card">
+          <img src="assets/images/founders_discussing.jpg" alt="LINKURA Board & Founders Meeting" />
+        </div>
+      </div>
+
+      <!-- 5 Core Values -->
+      <div class="values-header">
+        <h3 class="text-gradient" id="valuesTitle" style="font-size: 1.8rem; font-weight: 800;">قيمنا الجوهرية للتميز المؤسسي</h3>
+      </div>
+      <div class="values-grid" id="valuesContainer">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. SPECIALIZED INDUSTRIES & SECTORS
+       ========================================================================= -->
+  <section id="sectors" class="section-padding" style="background: rgba(14, 11, 14, 0.5);">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-tag" id="sectorsTag">القطاعات المتخصصة</span>
+        <h2 class="section-title text-gradient" id="sectorsTitle">خبرة متعمقة في إدارة كوادر القطاعات الحيوية</h2>
+        <p class="section-subtitle" id="sectorsSubtitle">فهم عميق لمتطلبات التوظيف وثقافة العمل في كل صناعة على حدة</p>
+      </div>
+
+      <div class="sectors-grid" id="sectorsContainer">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. FLEXIBLE DELIVERY MODELS (Onsite / Remote / Hybrid)
+       ========================================================================= -->
+  <section id="models" class="section-padding">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-tag" id="modelsTag">مرونة التشغيل</span>
+        <h2 class="section-title text-gradient" id="modelsTitle">نماذج تقديم الخدمة: اختر ما يناسب طبيعة عملك</h2>
+        <p class="section-subtitle" id="modelsSubtitle">نحن نتكيف تماماً مع بيئة عملك ونظامك الداخلي بدون أي قيود جغرافية أو لوجستية</p>
+      </div>
+
+      <div class="models-grid" id="modelsContainer">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       7. OPERATIONAL ROI: BATTLE ARENA & CRITERIA COMPARISON
+       ========================================================================= -->
+  <section id="comparison" class="section-padding" style="background: rgba(16, 12, 16, 0.6);">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-tag" id="compTag">الجدوى الاقتصادية والتشغيلية (Battle Arena)</span>
+        <h2 class="section-title text-gradient" id="compTitle">المقارنة الحاسمة: الـ HR الداخلي التقليدي مقابل شراكة لينكورا</h2>
+        <p class="section-subtitle" id="compSubtitle">شاهد الفارق الملموس بين أعباء التأسيس الفردي الداخلي وبين القوة التشغيلية لمنظومة لينكورا المتكاملة</p>
+      </div>
+
+      <!-- 1. Battle Arena Grid (VS Card) -->
+      <div class="comparison-battle-grid" id="comparisonBattleContainer">
+        <!-- Populated via JS -->
+      </div>
+
+      <!-- 2. Detailed 6 Criteria Cards Grid -->
+      <div style="margin-top: 50px;">
+        <div style="text-align: center; margin-bottom: 30px;">
+          <h3 class="text-gradient" style="font-size: 1.6rem; font-weight: 800;">مصفوفة المقارنة المباشرة بحسب المعايير</h3>
+        </div>
+        <div class="criteria-grid" id="comparisonCriteriaContainer">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       8. SERVICES BENTO GRID (7 Core Pillars)
+       ========================================================================= -->
+  <section id="services" class="section-padding">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-tag" id="servicesTag">مصفوفة الخدمات المتكاملة (7 ركائز أساسية)</span>
+        <h2 class="section-title text-gradient" id="servicesTitle">حلول احترافية تغطي دورة حياة الموظف من الألف إلى الياء</h2>
+        <p class="section-subtitle" id="servicesSubtitle">من لحظة تخطيط الاحتياجات الوظيفية وجذب الكفاءات، وحتى قيادة الأداء وحساب مسيرات الرواتب</p>
+      </div>
+
+      <div class="bento-grid" id="bentoGridContainer">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       9. PRICING & ROI CALCULATOR
+       ========================================================================= -->
+  <section id="pricing" class="section-padding">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-tag" id="pricingTag">باقات الاستثمار والشفافية</span>
+        <h2 class="section-title text-gradient" id="pricingTitle">تسعير مرن، عادل، ومبني على القيمة والعائد الفعلي</h2>
+        <p class="section-subtitle" id="pricingSubtitle">نقدم نموذجين واضحين للاستثمار لتلبية احتياجات التوظيف الفردي أو الإدارة الشهرية الكاملة بدون أي مصاريف خفية</p>
+      </div>
+
+      <!-- Pricing Tabs -->
+      <div class="pricing-tabs-wrapper">
+        <div class="pricing-tabs">
+          <button id="pricingTab1Btn" class="pricing-tab-btn active">
+            عمولة التوظيف المباشر (Talent Acquisition)
+          </button>
+          <button id="pricingTab2Btn" class="pricing-tab-btn">
+            باقات التعهيد الشهرية (HR Outsourcing)
+          </button>
+        </div>
+      </div>
+
+      <!-- Tab Content 1: Direct Talent Acquisition Calculator & Schedule -->
+      <div id="pricingTabContent1">
+        <div class="calc-card">
+          <div class="calc-grid">
+            <div>
+              <div class="calc-slider-wrapper">
+                <div class="slider-header">
+                  <span style="font-weight: 700; font-size: 1.15rem;" id="sliderLabelText">اختر عدد التعيينات المطلوبة:</span>
+                  <span class="slider-val-badge" id="sliderValDisplay">1</span>
+                </div>
+                <input type="range" id="hiresSlider" class="custom-range" min="1" max="500" value="1" step="1" />
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.98rem; line-height: 1.75;" id="sliderNoteText">
+                كلما زاد حجم التعيينات، حصلت شركتك على نسبة خصم تصاعدية على عمولة التعيين.
+              </p>
+              <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
+                <span class="bento-timeframe-tag">⏱ متوسط التعيين: 14 يوماً فقط</span>
+                <span class="bento-timeframe-tag">🛡 ضمان استبدال مجاني معتمد</span>
+                <span class="bento-timeframe-tag">🎯 فحص تقني وسلوكي 100%</span>
+              </div>
+            </div>
+
+            <div class="calc-result-box">
+              <div class="calc-result-title" id="commissionLabelText">نسبة العمولة من الراتب الإجمالي:</div>
+              <div class="calc-result-percent" id="commissionRateDisplay">100%</div>
+              <div class="calc-result-desc" id="commissionTierDesc">باقة 1 - 5 تعيينات</div>
+              <p style="font-size: 0.84rem; color: var(--text-dim); margin-bottom: 24px;" id="commissionDescText">
+                تُستحق فقط بعد استلام الموظف لعمله بنجاح، مع فترة ضمان واستبدال مجاني.
+              </p>
+              <button class="btn-primary open-modal-btn" style="width: 100%;" data-service="توظيف واستقطاب كفاءات (Talent Acquisition)">
+                ابدأ التوظيف الآن ↗
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Fan-Deck Overlapping Packages (Like Game Store UI Ref) -->
+        <div class="fandeck-section-wrapper">
+          <div class="fandeck-header-title">
+            <h4 id="tiersTableTitle">باقات وشرائح عمولة التوظيف المباشر (Fan-Deck Packages):</h4>
+            <p>انقر على أي باقة لاختيارها وتعديل حاسبة العائد التلقائية</p>
+          </div>
+          <div class="fandeck-stage" id="fandeckStage">
+            <!-- Populated dynamically via JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content 2: Monthly HR Outsourcing Subscriptions -->
+      <div id="pricingTabContent2" style="display: none;">
+        <div class="pricing-tiers-grid" id="pricingTiersContainer">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       10. FREE AUDIT ROADMAP SECTION
+       ========================================================================= -->
+  <section class="section-padding" style="background: rgba(14, 11, 14, 0.6);">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-tag" id="auditTag">جلسة التشخيص المجانية</span>
+        <h2 class="section-title text-gradient" id="auditTitle">ماذا يحدث في جلسة الاستشارة والتشخيص المجانية؟</h2>
+        <p class="section-subtitle" id="auditSubtitle">خطوة أولى مجانية 100% بدون أي التزام مالي لتقييم الوضع الراهن وتحديد مسار النمو</p>
+      </div>
+
+      <div class="audit-roadmap-grid" id="auditRoadmapContainer">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       11. THE 3-STEP PROCESS
+       ========================================================================= -->
+  <section id="process" class="section-padding">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-tag" id="processTag">رحلة العمل السريعة</span>
+        <h2 class="section-title text-gradient" id="processTitle">3 خطوات واضحة لبدء الشراكة مع لينكورا</h2>
+        <p class="section-subtitle" id="processSubtitle">منهجية مرنة وسلسة تضمن انطلاق منظومتك بأسرع وقت وبأعلى كفاءة تشغيلية</p>
+      </div>
+
+      <div class="process-grid" id="processContainer">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       12. FAQ ACCORDION
+       ========================================================================= -->
+  <section id="faq" class="section-padding" style="background: rgba(16, 12, 16, 0.5);">
+    <div class="site-container">
+      <div class="section-header">
+        <span class="section-tag" id="faqTag">الأسئلة الأكثر شيوعاً</span>
+        <h2 class="section-title text-gradient" id="faqTitle">إجابات شفافة ومباشرة على كل تساؤلاتك</h2>
+        <p class="section-subtitle" id="faqSubtitle">كل ما يهمك معرفته حول نماذج العمل، الضمانات، والتعاقد مع لينكورا</p>
+      </div>
+
+      <div class="faq-wrapper" id="faqContainer">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       13. FOOTER & HIGH-CONVERTING CTA BOX
+       ========================================================================= -->
+  <footer id="contact" class="section-padding" style="padding-bottom: 35px;">
+    <div class="site-container">
+      <!-- High Converting CTA Box -->
+      <div class="footer-cta-box">
+        <h2 class="text-gradient" id="footerCtaTitle">جاهز لبناء الفريق الذي يقود شركتك نحو القمة؟</h2>
+        <p id="footerCtaSubtitle">احجز جلسة استشارة مجانية الآن وتعرف على الحلول الاستراتيجية الأنسب لنمو شركتك مع خبراء لينكورا.</p>
+        <button class="btn-primary open-modal-btn" id="footerCtaBtn" style="font-size: 1.15rem; padding: 18px 42px;">
+          احجز استشارتك وتشخيصك المجاني الآن 🚀
+        </button>
+      </div>
+
+      <!-- Main Footer Info -->
+      <div class="footer-main">
+        <div class="footer-grid">
+          <!-- Col 1: Brand -->
+          <div class="footer-col">
+            <img src="assets/logo/linkura_brand.png" alt="LINKURA OUTSOURCE" style="height: 52px; margin-bottom: 20px;" />
+            <p id="footerBrandDesc" style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.75;">
+              شريك الأعمال الاستراتيجي الأول لإدارة وتعهيد الموارد البشرية والتوظيف المتسارع للشركات الناشئة والمؤسسات الكبرى في مصر والشرق الأوسط.
+            </p>
+          </div>
+
+          <!-- Col 2: Navigation Links -->
+          <div class="footer-col">
+            <h4 id="footerQuickLinksTitle">روابط سريعة</h4>
+            <ul class="footer-links">
+              <li><a href="#about">عن الشركة</a></li>
+              <li><a href="#services">مصفوفة الخدمات</a></li>
+              <li><a href="#sectors">القطاعات المتخصصة</a></li>
+              <li><a href="#comparison">مقارنة التعهيد</a></li>
+              <li><a href="#pricing">باقات الاستثمار</a></li>
+              <li><a href="#faq">الأسئلة الشائعة</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Services -->
+          <div class="footer-col">
+            <h4>الخدمات الرئيسية</h4>
+            <ul class="footer-links">
+              <li><a href="#services">التوظيف السريع (14 يوماً)</a></li>
+              <li><a href="#services">إدارة مسيرات الرواتب والامتثال</a></li>
+              <li><a href="#services">استقطاب وبناء علامة العمل</a></li>
+              <li><a href="#services">تقييم الأداء ومؤشرات KPIs</a></li>
+              <li><a href="#services">التدريب وبناء القادة</a></li>
+              <li><a href="#services">تخطيط القوى العاملة</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Contact -->
+          <div class="footer-col">
+            <h4 id="footerContactTitle">بيانات التواصل والمقر</h4>
+            <ul class="contact-info-list">
+              <li class="contact-info-item">
+                <span>📍</span>
+                <span id="footerAddress">6 ميدان الرفاعي، متفرع من شارع مصدق، الدقي، الجيزة، مصر</span>
+              </li>
+              <li class="contact-info-item">
+                <span>📱</span>
+                <a href="tel:+201070164412" id="footerPhone">+20 10 70164412</a>
+              </li>
+              <li class="contact-info-item">
+                <span>✉️</span>
+                <a href="mailto:linkura05@gmail.com" id="footerEmail">linkura05@gmail.com</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <div id="footerRights">جميع الحقوق محفوظة © 2026 LINKURA OUTSOURCE</div>
+          <div style="display: flex; gap: 20px;">
+            <a href="https://wa.me/201070164412" target="_blank" style="color: var(--text-muted); text-decoration: none;">WhatsApp Direct</a>
+            <a href="mailto:linkura05@gmail.com" style="color: var(--text-muted); text-decoration: none;">Corporate Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       14. INTERACTIVE CONSULTATION MODAL
+       ========================================================================= -->
+  <div id="consultationModal" class="modal-overlay">
+    <div class="modal-card">
+      <button id="modalCloseBtn" class="modal-close-btn" aria-label="Close Modal">&times;</button>
+      
+      <div style="text-align: center; margin-bottom: 30px;">
+        <h3 id="modalTitle" class="text-gradient" style="font-size: 1.7rem; font-weight: 800; margin-bottom: 8px;">
+          احجز جلسة تشخيص مجانية لشركتك
+        </h3>
+        <p id="modalSubtitle" style="color: var(--text-muted); font-size: 0.95rem;">
+          سيتواصل معك أحد كبار مستشارينا خلال 24 ساعة لمناقشة أهداف واحتياجات شركتك
+        </p>
+      </div>
+
+      <form id="consultationForm">
+        <div class="form-group">
+          <label id="modalNameLabel" for="modalNameInput">الاسم الكامل</label>
+          <input type="text" id="modalNameInput" class="form-control" required placeholder="أدخل اسمك الكريم" />
+        </div>
+
+        <div class="form-group">
+          <label id="modalPhoneLabel" for="modalPhoneInput">رقم الهاتف / الواتساب</label>
+          <input type="tel" id="modalPhoneInput" class="form-control" required placeholder="+20 10..." />
+        </div>
+
+        <div class="form-group">
+          <label id="modalCompanyLabel" for="modalCompanyInput">اسم الشركة وحجم الفريق الحالي</label>
+          <input type="text" id="modalCompanyInput" class="form-control" required placeholder="مثال: شركة العقارات - 25 موظف" />
+        </div>
+
+        <div class="form-group">
+          <label id="modalServiceLabel" for="modalServiceSelect">الخدمة أو الباقة المطلوبة</label>
+          <select id="modalServiceSelect" class="form-control">
+            <!-- Populated via JS -->
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label id="modalNotesLabel" for="modalNotesInput">ملاحظات إضافية أو تفاصيل التعيينات المطلوبة</label>
+          <textarea id="modalNotesInput" class="form-control" rows="3" placeholder="أخبرنا باحتياجاتك أو حجم فريقك"></textarea>
+        </div>
+
+        <button type="submit" id="modalSubmitBtn" class="btn-primary" style="width: 100%; font-size: 1.1rem; padding: 15px;">
+          إرسال طلب الاستشارة المجانية 🚀
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

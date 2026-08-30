@@ -1,0 +1,282 @@
+/* ==========================================================================
+   ENHANCED COMPARISON MATRIX CSS (Visual Battle Arena & Criteria Cards)
+   ========================================================================== */
+
+.comparison-arena-wrapper {
+  margin-top: 40px;
+}
+
+/* 1. Head-to-Head Battle Grid */
+.comparison-battle-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 24px;
+  align-items: stretch;
+  margin-bottom: 50px;
+}
+
+.battle-card {
+  border-radius: 30px;
+  padding: 44px 38px;
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.battle-card.traditional {
+  background: linear-gradient(180deg, rgba(32, 20, 24, 0.7) 0%, rgba(18, 14, 18, 0.95) 100%);
+  border: 1px solid rgba(255, 75, 75, 0.2);
+}
+
+.battle-card.traditional:hover {
+  border-color: rgba(255, 75, 75, 0.45);
+  transform: translateY(-6px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(255, 60, 60, 0.12);
+}
+
+.battle-card.linkura-card {
+  background: linear-gradient(180deg, rgba(48, 30, 22, 0.8) 0%, rgba(22, 18, 22, 0.98) 100%);
+  border: 2px solid var(--primary);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.85), 0 0 50px rgba(255, 109, 41, 0.25);
+  transform: scale(1.02);
+}
+
+.battle-card.linkura-card:hover {
+  transform: scale(1.04) translateY(-6px);
+  box-shadow: 0 35px 90px rgba(0, 0, 0, 0.9), 0 0 65px rgba(255, 109, 41, 0.35);
+}
+
+.battle-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 18px;
+  border-radius: 100px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.battle-badge.traditional-badge {
+  background: rgba(255, 75, 75, 0.12);
+  color: #ff6b6b;
+  border: 1px solid rgba(255, 75, 75, 0.3);
+}
+
+.battle-badge.linkura-badge {
+  background: var(--primary);
+  color: #fff;
+  border: 1px solid var(--primary-light);
+  box-shadow: 0 0 20px var(--primary-glow);
+}
+
+.battle-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.battle-subtitle {
+  font-size: 0.98rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin-bottom: 32px;
+}
+
+.battle-items-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.battle-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  transition: var(--transition-smooth);
+}
+
+.battle-card.traditional .battle-item:hover {
+  background: rgba(255, 70, 70, 0.05);
+  border-color: rgba(255, 70, 70, 0.2);
+}
+
+.battle-card.linkura-card .battle-item {
+  background: rgba(255, 109, 41, 0.05);
+  border-color: rgba(255, 109, 41, 0.15);
+}
+
+.battle-card.linkura-card .battle-item:hover {
+  background: rgba(255, 109, 41, 0.12);
+  border-color: var(--primary);
+  transform: translateX(-4px);
+}
+
+body.lang-en .battle-card.linkura-card .battle-item:hover {
+  transform: translateX(4px);
+}
+
+.battle-item-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.battle-item-content h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.battle-item-content p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* Central VS Divider */
+.battle-vs-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.battle-vs-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #181418;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  font-family: var(--font-code);
+  font-size: 1.4rem;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 30px var(--primary-glow);
+  z-index: 5;
+}
+
+/* 2. Interactive Comparison Metric Cards (Bento Criteria) */
+.criteria-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.criteria-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 24px;
+  padding: 32px 28px;
+  transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.criteria-card:hover {
+  border-color: var(--border-glow);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 30px rgba(255, 109, 41, 0.15);
+}
+
+.criteria-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.criteria-icon-box {
+  width: 52px;
+  height: 52px;
+}
+
+.criteria-icon-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.criteria-advantage-chip {
+  background: rgba(255, 109, 41, 0.12);
+  border: 1px solid var(--primary);
+  color: var(--primary-light);
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 50px;
+}
+
+.criteria-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.criteria-split {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.criteria-side {
+  padding: 12px 16px;
+  border-radius: 12px;
+}
+
+.criteria-side.traditional-side {
+  background: rgba(255, 75, 75, 0.05);
+  border: 1px solid rgba(255, 75, 75, 0.15);
+}
+
+.criteria-side.linkura-side {
+  background: rgba(255, 109, 41, 0.08);
+  border: 1px solid rgba(255, 109, 41, 0.3);
+}
+
+.side-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.side-label.traditional-label { color: #ff6b6b; }
+.side-label.linkura-label { color: var(--primary); }
+
+.side-text {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.criteria-side.linkura-side .side-text {
+  color: #FFFFFF;
+  font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+  .comparison-battle-grid {
+    grid-template-columns: 1fr;
+  }
+  .battle-vs-divider {
+    margin: 10px 0;
+  }
+  .criteria-grid {
+    grid-template-columns: 1fr;
+  }
+}
