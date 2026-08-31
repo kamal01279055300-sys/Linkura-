@@ -277,6 +277,29 @@ body.lang-en .battle-card.linkura-card .battle-item:hover {
     margin: 10px 0;
   }
   .criteria-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .criteria-grid {
     grid-template-columns: 1fr;
+  }
+  .battle-card {
+    padding: 30px 20px;
+    border-radius: 22px;
+  }
+  .battle-title {
+    font-size: 1.4rem;
+  }
+  .battle-item {
+    padding: 12px 14px;
+    gap: 12px;
+  }
+  .battle-item-content h4 {
+    font-size: 0.96rem;
+  }
+  .battle-item-content p {
+    font-size: 0.84rem;
   }
 }

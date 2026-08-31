@@ -222,12 +222,30 @@
 
 @media (max-width: 768px) {
   .fandeck-stage {
-    flex-direction: column;
-    align-items: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 14px;
+    padding: 20px 10px 30px 10px;
+  }
+  .fandeck-stage::-webkit-scrollbar {
+    display: none;
   }
   .fandeck-card {
-    width: 100%;
-    max-width: 320px;
-    min-height: auto;
+    flex-shrink: 0;
+    width: 220px;
+    min-height: 400px;
+    scroll-snap-align: center;
+    transform: none !important;
+    padding: 22px 16px;
+    border-radius: 22px;
+  }
+  .fandeck-card:hover {
+    transform: translateY(-6px) scale(1.02) !important;
   }
 }
