@@ -3,7 +3,7 @@
    Brand Palette: #FF6D29 (Neon Orange), #161316 (Obsidian), #453027 (Amber Brown)
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Alexandria:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap');
 @import url('comparison.css');
 @import url('fandeck.css');
 @import url('motion.css');
@@ -29,8 +29,8 @@
   --text-muted: #B8B8B8;
   --text-dim: #787878;
   
-  --font-ar: 'Alexandria', sans-serif;
-  --font-en: 'Plus Jakarta Sans', sans-serif;
+  --font-ar: 'Cairo', 'Alexandria', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-en: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-code: 'Space Grotesk', monospace;
   
   --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
@@ -55,15 +55,43 @@ body {
   background-color: var(--bg-deep);
   color: var(--text-white);
   overflow-x: hidden;
-  line-height: 1.7;
+  line-height: 1.8;
   direction: rtl;
   text-align: right;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Zero Letter-Spacing for Arabic Script to prevent character squishing & collisions */
+body:not(.lang-en) h1,
+body:not(.lang-en) h2,
+body:not(.lang-en) h3,
+body:not(.lang-en) h4,
+body:not(.lang-en) h5,
+body:not(.lang-en) h6,
+body:not(.lang-en) p,
+body:not(.lang-en) span,
+body:not(.lang-en) a,
+body:not(.lang-en) button,
+body:not(.lang-en) .hero-title,
+body:not(.lang-en) .section-title,
+body:not(.lang-en) .manifesto-big-title,
+body:not(.lang-en) .battle-title,
+body:not(.lang-en) .criteria-title {
+  letter-spacing: 0 !important;
+  word-spacing: 0.02em;
 }
 
 body.lang-en {
   font-family: var(--font-en);
   direction: ltr;
   text-align: left;
+}
+
+body.lang-en .hero-title,
+body.lang-en .section-title,
+body.lang-en .manifesto-big-title {
+  letter-spacing: -0.02em;
 }
 
 ::selection {
@@ -187,11 +215,10 @@ body.lang-en {
 }
 
 .section-title {
-  font-size: 2.8rem;
+  font-size: 2.7rem;
   font-weight: 800;
-  line-height: 1.25;
+  line-height: 1.42;
   margin-bottom: 18px;
-  letter-spacing: -0.02em;
 }
 
 .section-subtitle {
