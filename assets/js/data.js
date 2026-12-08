@@ -402,7 +402,7 @@ const linkuraData = {
         {
           name: "الباقة التأسيسية",
           target: "للشركات الناشئة (1 - 10 موظفين)",
-          price: "15,000",
+          price: "25,000",
           desc: "الحل الأمثل لتأسيس منظومة الموارد البشرية وضبط العقود والرواتب من اليوم الأول.",
           features: [
             "إدارة مسيرات الرواتب والتأمينات الاجتماعية",
@@ -416,7 +416,7 @@ const linkuraData = {
         {
           name: "باقة النمو والتوسع",
           target: "للشركات النامية (11 - 30 موظفاً)",
-          price: "25,000",
+          price: "35,000",
           desc: "الباقة الأكثر شمولاً للشركات التي تتوسع وتبني فرق عمل قوية ومستقرة.",
           features: [
             "كل مزايا الباقة التأسيسية",
@@ -431,7 +431,7 @@ const linkuraData = {
         {
           name: "باقة المؤسسات المتقدمة",
           target: "للشركات الكبرى (+31 موظفاً)",
-          price: "35,000",
+          price: "50,000",
           desc: "إدارة موارد بشرية كاملة تغطي كافة الفروع والقطاعات بأعلى معايير الحوكمة.",
           features: [
             "إدارة كاملة غير محدودة للموارد البشرية",
@@ -527,8 +527,8 @@ const linkuraData = {
       quickLinks: "روابط سريعة",
       contactTitle: "بيانات التواصل والمقر",
       address: "6 ميدان الرفاعي، متفرع من شارع مصدق، الدقي، الجيزة، مصر",
-      phone: "+20 10 70164412",
-      email: "linkura05@gmail.com",
+      phone: "01043473207",
+      email: "info@linkura.site",
       rights: "جميع الحقوق محفوظة © 2026 LINKURA OUTSOURCE"
     },
     modal: {
@@ -543,9 +543,9 @@ const linkuraData = {
       serviceOptions: [
         "جلسة تشخيص واستشارة مجانية (Free HR Audit)",
         "توظيف واستقطاب كفاءات (Talent Acquisition)",
-        "الباقة التأسيسية (15,000 ج.م / شهرياً)",
-        "باقة النمو والتوسع (25,000 ج.م / شهرياً)",
-        "باقة المؤسسات المتقدمة (35,000 ج.م / شهرياً)",
+        "الباقة التأسيسية (25,000 ج.م / شهرياً)",
+        "باقة النمو والتوسع (35,000 ج.م / شهرياً)",
+        "باقة المؤسسات المتقدمة (50,000 ج.م / شهرياً)",
         "إدارة مسيرات الرواتب والامتثال (Payroll & Compliance)",
         "الهيكلة وتخطيط القوى العاملة (Workforce Planning)",
         "إدارة الأداء ومؤشرات KPIs (Performance Management)"
@@ -957,7 +957,7 @@ const linkuraData = {
         {
           name: "Startup Core Tier",
           target: "Startups & Small Teams (Up to 20 staff)",
-          price: "15,000",
+          price: "25,000",
           desc: "The essential plug-and-play HR foundation without hiring an internal HR department.",
           features: [
             "Internal policies, grading & employee handbooks",
@@ -967,12 +967,12 @@ const linkuraData = {
             "Dedicated WhatsApp & email ticketing support",
             "Exclusive discount on direct recruitment fees"
           ],
-          btnText: "Choose Startup Core (15,000 EGP)"
+          btnText: "Choose Startup Core (25,000 EGP)"
         },
         {
           name: "SME Scale Tier",
           target: "Growth & Mid-Sized Firms (20 to 100 staff)",
-          price: "30,000",
+          price: "35,000",
           popular: true,
           desc: "Advanced HR governance driving fast-paced team scaling and performance tracking.",
           features: [
@@ -983,7 +983,7 @@ const linkuraData = {
             "Dedicated Linkura HR partner with regular on-site visits",
             "Weekly executive KPI dashboards for C-Level"
           ],
-          btnText: "Choose SME Scale (30,000 EGP)"
+          btnText: "Choose SME Scale (35,000 EGP)"
         },
         {
           name: "Enterprise Plus Tier",
@@ -1088,8 +1088,8 @@ const linkuraData = {
       quickLinks: "Quick Links",
       contactTitle: "Headquarters & Contact",
       address: "6 Refaey Square, Off Mossadak St, Dokki, Giza, Egypt",
-      phone: "+20 10 70164412",
-      email: "linkura05@gmail.com",
+      phone: "01043473207",
+      email: "info@linkura.site",
       rights: "All Rights Reserved © 2026 LINKURA OUTSOURCE"
     },
     modal: {
@@ -1101,8 +1101,8 @@ const linkuraData = {
       serviceLabel: "Requested Service or Tier",
       serviceOptions: [
         "Precision Talent Acquisition",
-        "Startup Core Subscription (15,000 EGP)",
-        "SME Scale Subscription (30,000 EGP)",
+        "Startup Core Subscription (25,000 EGP)",
+        "SME Scale Subscription (35,000 EGP)",
         "Enterprise Plus Subscription (50,000 EGP)",
         "Payroll & Labor Law Compliance",
         "General HR Consultation & Manpower Planning"

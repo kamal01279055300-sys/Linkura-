@@ -671,7 +671,7 @@ document.addEventListener('DOMContentLoaded', () => {
         `🎯 *الخدمة المطلوبة:* ${service}%0A` +
         `📝 *ملاحظات:* ${notes || 'لا يوجد'}`;
 
-      const whatsappUrl = `https://wa.me/201070164412?text=${message}`;
+      const whatsappUrl = `https://wa.me/201043473207?text=${message}`;
       window.open(whatsappUrl, '_blank');
       closeModal();
       consultationForm.reset();
