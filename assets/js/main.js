@@ -545,6 +545,44 @@ document.addEventListener('DOMContentLoaded', () => {
     const selectEl = document.getElementById('modalServiceSelect');
     if (selectEl) {
       selectEl.innerHTML = d.serviceOptions.map(opt => `<option value="${opt}">${opt}</option>`).join('');
+      renderCustomServiceDropdown(d.serviceOptions, selectEl.value);
+    }
+  }
+
+  function renderCustomServiceDropdown(options, selectedValue) {
+    const menuEl = document.getElementById('modalServiceMenu');
+    const triggerTextEl = document.getElementById('modalServiceTriggerText');
+    if (!menuEl || !triggerTextEl || !options.length) return;
+
+    const activeVal = options.includes(selectedValue) ? selectedValue : options[0];
+    triggerTextEl.textContent = activeVal;
+
+    menuEl.innerHTML = options.map(opt => `
+      <li class="custom-select-option ${opt === activeVal ? 'selected' : ''}" role="option" aria-selected="${opt === activeVal}" data-value="${opt.replace(/"/g, '&quot;')}">
+        <span>${opt}</span>
+        <span class="option-check">✓</span>
+      </li>
+    `).join('');
+  }
+
+  function syncCustomServiceDropdown(value) {
+    const selectEl = document.getElementById('modalServiceSelect');
+    const menuEl = document.getElementById('modalServiceMenu');
+    const triggerTextEl = document.getElementById('modalServiceTriggerText');
+    if (!selectEl || !menuEl || !triggerTextEl) return;
+
+    const options = Array.from(selectEl.options).map(o => o.value);
+    let matched = options.find(o => o === value) || options.find(o => value && o.includes(value));
+    if (!matched && options.length) matched = options[0];
+
+    if (matched) {
+      selectEl.value = matched;
+      triggerTextEl.textContent = matched;
+      menuEl.querySelectorAll('.custom-select-option').forEach(li => {
+        const isSelected = li.getAttribute('data-value') === matched;
+        li.classList.toggle('selected', isSelected);
+        li.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+      });
     }
   }
 
@@ -624,18 +662,51 @@ document.addEventListener('DOMContentLoaded', () => {
   // 19. Modal Controls
   const modalOverlay = document.getElementById('consultationModal');
   const modalCloseBtn = document.getElementById('modalCloseBtn');
+  const serviceWrapper = document.getElementById('modalServiceWrapper');
+  const serviceTrigger = document.getElementById('modalServiceTrigger');
+  const serviceMenu = document.getElementById('modalServiceMenu');
+
+  function closeServiceDropdown() {
+    serviceWrapper?.classList.remove('open');
+    serviceTrigger?.setAttribute('aria-expanded', 'false');
+  }
+
+  serviceTrigger?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = serviceWrapper?.classList.toggle('open');
+    serviceTrigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  serviceMenu?.addEventListener('click', (e) => {
+    const optionEl = e.target.closest('.custom-select-option');
+    if (!optionEl) return;
+    const val = optionEl.getAttribute('data-value') || '';
+    syncCustomServiceDropdown(val);
+    closeServiceDropdown();
+  });
+
+  document.addEventListener('click', (e) => {
+    if (serviceWrapper && !serviceWrapper.contains(e.target)) {
+      closeServiceDropdown();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeServiceDropdown();
+  });
 
   function openModal(defaultService = '') {
     if (modalOverlay) {
+      closeServiceDropdown();
       modalOverlay.classList.add('active');
       if (defaultService) {
-        const select = document.getElementById('modalServiceSelect');
-        if (select) select.value = defaultService;
+        syncCustomServiceDropdown(defaultService);
       }
     }
   }
 
   function closeModal() {
+    closeServiceDropdown();
     modalOverlay?.classList.remove('active');
   }
 
@@ -675,6 +746,7 @@ document.addEventListener('DOMContentLoaded', () => {
       window.open(whatsappUrl, '_blank');
       closeModal();
       consultationForm.reset();
+      syncCustomServiceDropdown('');
     });
   }
 
